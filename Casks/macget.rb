@@ -1,6 +1,6 @@
 cask "macget" do
-  version "1.5.0"
-  sha256 "e827508cba8badeb1d38ea128809853febfc03e0ffa2c571ed178d64ae0976b4"
+  version "1.6.0"
+  sha256 "7da241f174bb96fe6ced0dd4f56d52bc0ba3e6c6f98fcbc93ddafb889ee8912c"
 
   url "https://github.com/Suryansh-Codes2209/Macget/releases/download/v#{version}/macget.dmg"
   name "MacGet"
